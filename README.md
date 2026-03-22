@@ -1,6 +1,6 @@
 # 🤖 AI Buddy – WhatsApp AI Assistant
 
-AI Buddy is an intelligent, menu-driven WhatsApp chatbot powered by Python (Flask) and the **WhatsApp Business Cloud API**. It acts as your smart assistant for reminders, grammar correction, translation, file conversions, expense tracking, email writing, currency conversion, weather updates, and more — all through WhatsApp!
+AI Buddy is an intelligent, menu-driven WhatsApp chatbot powered by Python (Flask) and the **WhatsApp Business Cloud API**. It acts as your smart assistant for reminders, grammar correction, translation, file conversions, expense tracking, email writing, currency conversion, weather updates, and more — all through WhatsApp
 
 ---
 
